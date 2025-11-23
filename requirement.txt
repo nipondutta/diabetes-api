@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+numpy
+scikit-learn
+pickle-mixin
+pandas
+matplotlib
+seaborn
