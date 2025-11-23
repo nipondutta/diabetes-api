@@ -6,3 +6,4 @@ pickle-mixin
 pandas
 matplotlib
 seaborn
+kagglehub
